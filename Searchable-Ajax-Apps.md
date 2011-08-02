@@ -1,6 +1,8 @@
 @page ajaxy Searchable Ajax Apps
 @parent tutorials 2
 
+[[test]]
+
 This tutorial walks you through building a simple widget
 that listens for changes in the browser location hash
 and updates the content of the page.  It demonstrates how to make
