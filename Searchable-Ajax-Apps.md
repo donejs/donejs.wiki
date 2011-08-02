@@ -1,7 +1,7 @@
 @page ajaxy Searchable Ajax Apps
 @parent tutorials 2
 
-(test)[test]
+[test](test) [[test]]
 
 This tutorial walks you through building a simple widget
 that listens for changes in the browser location hash
